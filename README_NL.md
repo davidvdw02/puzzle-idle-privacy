@@ -1,4 +1,30 @@
-# Minesweeper Idle — openbaar privacybeleid
+# Minesweeper Idle — openbaar privacybeleid (doorverwijzing)
+
+> **Status van deze branch (`redirect/coppercompile-privacy`):** voorbereide doorverwijzing,
+> **nog niet actief**. Zolang deze branch niet in `main` is gemerged, blijft de bestaande
+> beleidstekst op https://davidvdw02.github.io/puzzle-idle-privacy/ gewoon online.
+>
+> Nieuwe canonieke URL: **https://coppercompile.com/products/minesweeper-idle/privacy**
+>
+> Alle al gepubliceerde game-versies (elke build van vóór de URL-wissel in de game) openen
+> nog deze GitHub Pages-URL. Deze site moet daarom **bereikbaar blijven**: niet verwijderen,
+> Pages niet uitzetten en de repository niet privé maken of hernoemen.
+>
+> ### Activeren (pas na publicatie van het nieuwe beleid)
+>
+> 1. Controleer dat https://coppercompile.com/products/minesweeper-idle/privacy **HTTP 200**
+>    geeft en de door de eigenaar goedgekeurde tekst toont (privévenster, desktop en telefoon).
+> 2. Werk Google Play Console (App content → Privacy policy) en AdMob (Privacy & messaging)
+>    bij naar de nieuwe URL.
+> 3. Merge deze branch naar `main`. GitHub Pages publiceert automatisch (legacy build vanaf
+>    `main` / root).
+> 4. Controleer daarna: `https://davidvdw02.github.io/puzzle-idle-privacy/`,
+>    `...?lang=nl` en een willekeurig subpad (404.html) sturen alle drie door naar de nieuwe URL;
+>    de pagina bevat een canonical-link en een zichtbare link voor browsers zonder JavaScript.
+> 5. Terugdraaien: revert de merge-commit op `main`; de oude beleidstekst staat in de Git-geschiedenis.
+>
+> De oude, tweetalige beleidstekst hieronder beschrijft de situatie vóór de doorverwijzing.
+
 
 Dit is de **statische, tweetalige privacywebsite** voor de Android-game
 **Minesweeper Idle** van Copper Compile Programming.
